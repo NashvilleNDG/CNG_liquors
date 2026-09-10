@@ -5591,3 +5591,920 @@ a.hero-card:hover {
     right: -10px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Wine Store Murfreesboro landing page (WSM)
+   -------------------------------------------------------------------------- */
+[id="styles"],
+[id="pairing"],
+[id="visit"] {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+/* Section 1 — Hero */
+.wsm-hero {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 80px;
+  box-sizing: border-box;
+}
+
+.wsm-hero__bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: 100%;
+  z-index: 0;
+  background-image: url('../image/wine-glass.webp');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.wsm-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(115deg, rgba(12, 6, 8, 0.94) 0%, rgba(12, 6, 8, 0.78) 45%, rgba(12, 6, 8, 0.35) 100%);
+}
+
+.wsm-hero__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.wsm-hero__content {
+  max-width: 640px;
+  padding: 72px 0;
+}
+
+.wsm-hero__eyebrow {
+  display: inline-block;
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  padding: 7px 16px;
+  border: 1px solid rgba(201, 168, 76, 0.35);
+  border-radius: 100px;
+}
+
+.wsm-hero__title {
+  font-family: Georgia, "Playfair Display", serif;
+  color: #ffffff;
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.08;
+  margin: 0 0 18px;
+}
+
+.wsm-hero__title-accent {
+  color: #C9A84C;
+}
+
+.wsm-hero__desc {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 30px;
+  max-width: 560px;
+}
+
+.wsm-hero__btns {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.wsm-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.wsm-hero__btn--filled {
+  background: #7B1D2E;
+  color: #ffffff;
+  border: none;
+}
+
+.wsm-hero__btn--filled:hover {
+  background: #6B1527;
+}
+
+.wsm-hero__btn--outline {
+  background: transparent;
+  color: #C9A84C;
+  border: 1.5px solid rgba(201, 168, 76, 0.55);
+}
+
+.wsm-hero__btn--outline:hover {
+  border-color: #C9A84C;
+  background: rgba(201, 168, 76, 0.12);
+}
+
+.wsm-hero__facts {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.wsm-hero__fact {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+}
+
+.wsm-hero__fact svg {
+  flex-shrink: 0;
+}
+
+/* Section 2 — Intro + tiles */
+.wsm-intro {
+  background: #ffffff;
+  padding: 88px 80px;
+}
+
+.wsm-intro__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.wsm-intro__text {
+  flex: 1.15;
+  min-width: 0;
+}
+
+.wsm-intro__eyebrow {
+  display: block;
+  color: #8B1A2F;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.wsm-intro__title {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin: 0 0 22px;
+}
+
+.wsm-intro__p {
+  font-size: 15px;
+  color: #444444;
+  line-height: 1.85;
+  margin: 0 0 16px;
+}
+
+.wsm-intro__p a {
+  color: #7B1D2E;
+  text-decoration: none;
+}
+
+.wsm-intro__aside {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wsm-tile {
+  background: #F5F0E8;
+  border-left: 3px solid #7B1D2E;
+  border-radius: 0 12px 12px 0;
+  padding: 18px 22px;
+}
+
+.wsm-tile__label {
+  display: block;
+  color: #8B1A2F;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.wsm-tile__value {
+  display: block;
+  color: #2d2d2d;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Section 3 — Shop by style */
+.wsm-styles {
+  background: #F5F0E8;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-section__eyebrow {
+  display: block;
+  color: #8B1A2F;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.wsm-section__title {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.wsm-section__desc {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 620px;
+  margin: 0 auto 48px;
+}
+
+.wsm-styles__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.wsm-style-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px 26px;
+  border: 1px solid #e9e2d7;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.wsm-style-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #7B1D2E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.wsm-style-card__title {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 10px;
+}
+
+.wsm-style-card__desc {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.wsm-style-card__grapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.wsm-style-card__grape {
+  background: #F5F0E8;
+  color: #6B1527;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #e6ddd0;
+}
+
+/* Section 4 — Regions (dark) */
+.wsm-regions {
+  background: #1a1510;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-regions__eyebrow {
+  display: block;
+  color: #C9A84C;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.wsm-regions__title {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 14px;
+}
+
+.wsm-regions__desc {
+  color: #a89880;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 620px;
+  margin: 0 auto 48px;
+}
+
+.wsm-regions__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 56px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.wsm-region {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.16);
+}
+
+.wsm-region__head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.wsm-region__name {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  font-family: Georgia, "Playfair Display", serif;
+}
+
+.wsm-region__country {
+  color: #C9A84C;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.wsm-region__note {
+  color: #a89880;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Section 5 — Pairing table */
+.wsm-pairing {
+  background: #ffffff;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-pairing__table-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+  border: 1px solid #ece5da;
+  border-radius: 14px;
+}
+
+.wsm-pairing__table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.wsm-pairing__table th {
+  background: #F5F0E8;
+  color: #6B1527;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 16px 22px;
+  border-bottom: 1px solid #e6ddd0;
+}
+
+.wsm-pairing__table td {
+  padding: 16px 22px;
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.6;
+  border-bottom: 1px solid #f2ece3;
+  vertical-align: top;
+}
+
+.wsm-pairing__table tr:last-child td {
+  border-bottom: none;
+}
+
+.wsm-pairing__dish {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.wsm-pairing__pour {
+  color: #7B1D2E;
+  font-weight: 600;
+}
+
+.wsm-pairing__note {
+  color: #777777;
+  font-size: 14px;
+  margin: 24px auto 0;
+  max-width: 620px;
+  line-height: 1.7;
+}
+
+.wsm-pairing__note a {
+  color: #7B1D2E;
+  text-decoration: none;
+}
+
+/* Section 6 — Price tiers */
+.wsm-tiers {
+  background: #F5F0E8;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-tiers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 980px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.wsm-tier {
+  background: #ffffff;
+  border: 1px solid #e9e2d7;
+  border-radius: 16px;
+  padding: 32px 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.wsm-tier--featured {
+  background: #7B1D2E;
+  border-color: #7B1D2E;
+}
+
+.wsm-tier__label {
+  display: block;
+  color: #8B1A2F;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.wsm-tier--featured .wsm-tier__label {
+  color: #E8C87A;
+}
+
+.wsm-tier__price {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 14px;
+}
+
+.wsm-tier--featured .wsm-tier__price {
+  color: #ffffff;
+}
+
+.wsm-tier__desc {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.wsm-tier--featured .wsm-tier__desc {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* Section 7 — Occasions */
+.wsm-occasions {
+  background: #ffffff;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-occasions__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.wsm-occasion {
+  background: #FAF8F4;
+  border-radius: 14px;
+  padding: 26px 24px;
+  text-align: left;
+  border: 1px solid #f0eae0;
+}
+
+.wsm-occasion__title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px;
+}
+
+.wsm-occasion__title svg {
+  flex-shrink: 0;
+}
+
+.wsm-occasion__text {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.wsm-occasion__text a {
+  color: #7B1D2E;
+  text-decoration: none;
+}
+
+/* Section 8 — Visit / delivery (dark) */
+.wsm-visit {
+  background: #1a1510;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-visit__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.wsm-visit-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 168, 76, 0.18);
+  border-radius: 16px;
+  padding: 34px 32px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.wsm-visit-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(201, 168, 76, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.wsm-visit-card__title {
+  font-family: Georgia, "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 16px;
+}
+
+.wsm-visit-card__row {
+  color: #a89880;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 10px;
+}
+
+.wsm-visit-card__row strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.wsm-visit-card__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+  padding: 13px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #7B1D2E;
+  color: #ffffff;
+  transition: background 0.2s ease;
+  align-self: flex-start;
+}
+
+.wsm-visit-card__btn:hover {
+  background: #6B1527;
+}
+
+.wsm-visit-card__btn--gold {
+  background: #C9A84C;
+  color: #1a1510;
+}
+
+.wsm-visit-card__btn--gold:hover {
+  background: #d9b95e;
+}
+
+/* Section 9 — FAQ */
+.wsm-faq {
+  background: #F5F0E8;
+  padding: 88px 80px;
+  text-align: center;
+}
+
+.wsm-faq__list {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.wsm-faq .faq-item {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e8e2d9;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.wsm-faq .faq-question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 19px 24px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-align: left;
+  font-family: inherit;
+}
+
+.wsm-faq .faq-icon {
+  color: #7B1D2E;
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.wsm-faq .faq-item.is-open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.wsm-faq .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+
+.wsm-faq .faq-answer p {
+  padding: 0 24px 19px 24px;
+  border-top: 1px solid #f0ebe3;
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.75;
+}
+
+/* Section 10 — Closing CTA */
+.wsm-cta {
+  background: #ffffff;
+  padding: 70px 40px;
+}
+
+.wsm-cta__card {
+  background: radial-gradient(ellipse at 30% 20%, #4a1220 0%, #2a0d13 45%, #16090c 100%);
+  border-radius: 24px;
+  padding: 64px 72px;
+  max-width: 940px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wsm-cta__title {
+  font-family: Georgia, "Playfair Display", serif;
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.wsm-cta__title-accent {
+  color: #C9A84C;
+}
+
+.wsm-cta__desc {
+  color: #c3ae9a;
+  font-size: 16px;
+  line-height: 1.75;
+  max-width: 620px;
+  margin: 0 auto 34px;
+}
+
+.wsm-cta__btns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.wsm-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 210px;
+  padding: 15px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background 0.2s ease;
+}
+
+.wsm-cta__btn--filled {
+  background: #C9A84C;
+  color: #1a1510;
+  border: none;
+}
+
+.wsm-cta__btn--filled:hover {
+  background: #d9b95e;
+}
+
+.wsm-cta__btn--outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.wsm-cta__btn--outline:hover {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* WSM responsive */
+@media (max-width: 1023px) {
+  .wsm-styles__grid,
+  .wsm-occasions__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .wsm-hero {
+    padding: 0 24px;
+    min-height: 520px;
+  }
+
+  .wsm-hero__title {
+    font-size: 42px;
+  }
+
+  .wsm-intro__inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .wsm-regions__grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .wsm-tiers__grid,
+  .wsm-visit__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .wsm-hero__content {
+    padding: 56px 0;
+  }
+
+  .wsm-hero__btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .wsm-section__title,
+  .wsm-regions__title {
+    font-size: 30px;
+  }
+
+  .wsm-cta__title {
+    font-size: 30px;
+  }
+
+  .wsm-cta__card {
+    padding: 44px 26px;
+  }
+
+  .wsm-cta__btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 599px) {
+  .wsm-intro,
+  .wsm-styles,
+  .wsm-regions,
+  .wsm-pairing,
+  .wsm-tiers,
+  .wsm-occasions,
+  .wsm-visit,
+  .wsm-faq {
+    padding: 56px 24px;
+  }
+
+  .wsm-cta {
+    padding: 40px 16px;
+  }
+
+  .wsm-hero__title {
+    font-size: 34px;
+  }
+
+  .wsm-styles__grid,
+  .wsm-occasions__grid {
+    grid-template-columns: 1fr;
+  }
+}
