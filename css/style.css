@@ -9237,3 +9237,757 @@ a.hero-card:hover {
   .cbs-hero__title { font-size: 31px; }
   .cbs-styles__grid { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   Bourbon & Whiskey Store Murfreesboro — page styles (bws-)
+   ========================================================================== */
+
+.bws-eyebrow {
+  display: block;
+  color: #B87333;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.bws-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1A1A1A;
+  line-height: 1.22;
+  margin: 0 0 16px;
+}
+
+.bws-lede {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #4a4a4a;
+  margin: 0 0 36px;
+  max-width: 760px;
+}
+
+/* ---------- Section 1 — Hero ---------- */
+.bws-hero {
+  position: relative;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.bws-hero__bg {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 100vw; height: 100%;
+  z-index: 0;
+  background-image: url('../image/jd-tn-honey-bottle.webp');
+  background-size: cover;
+  background-position: center 28%;
+}
+
+.bws-hero__overlay {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 100vw; height: 100%;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(20, 11, 3, 0.56) 0%, rgba(14, 8, 2, 0.82) 72%),
+    linear-gradient(180deg, rgba(14, 8, 2, 0.72) 0%, rgba(14, 8, 2, 0.58) 45%, rgba(14, 8, 2, 0.95) 100%);
+}
+
+.bws-hero__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  width: 100%;
+  text-align: center;
+  padding: 76px 0;
+}
+
+.bws-hero__tag {
+  display: inline-block;
+  color: #E0A458;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.4px;
+  text-transform: uppercase;
+  border-top: 1px solid rgba(224, 164, 88, 0.45);
+  border-bottom: 1px solid rgba(224, 164, 88, 0.45);
+  padding: 7px 18px;
+  margin-bottom: 26px;
+}
+
+.bws-hero__title {
+  font-size: 46px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.12;
+  margin: 0 0 20px;
+  letter-spacing: -0.6px;
+}
+
+.bws-hero__title-accent { color: #E0A458; }
+
+.bws-hero__desc {
+  color: #efe6da;
+  font-size: 17px;
+  line-height: 1.78;
+  margin: 0 auto 30px;
+  max-width: 640px;
+}
+
+.bws-hero__btns {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.bws-hero__btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.bws-hero__btn--filled {
+  background: #B87333;
+  color: #ffffff;
+  border: 1px solid #B87333;
+}
+.bws-hero__btn--filled:hover { background: #a2642b; border-color: #a2642b; }
+
+.bws-hero__btn--outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.58);
+}
+.bws-hero__btn--outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #ffffff; }
+
+/* ---------- Section 2 — Comparison table ---------- */
+.bws-compare {
+  background: #F9F7F4;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-compare__inner { max-width: 1100px; margin: 0 auto; }
+
+.bws-table-wrap {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e2dcd2;
+  background: #ffffff;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bws-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  min-width: 760px;
+}
+
+.bws-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 18px 20px 0;
+  font-size: 13px;
+  color: #6a6a6a;
+  font-style: italic;
+}
+
+.bws-table th,
+.bws-table td {
+  padding: 15px 18px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #ece7df;
+  line-height: 1.6;
+}
+
+.bws-table thead th {
+  background: #2a1d10;
+  color: #E0A458;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  border-bottom: none;
+  white-space: nowrap;
+}
+
+.bws-table tbody tr:last-child th,
+.bws-table tbody tr:last-child td { border-bottom: none; }
+
+.bws-table tbody tr:nth-child(even) { background: #fdfbf8; }
+
+.bws-table tbody th {
+  font-weight: 700;
+  color: #1A1A1A;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.bws-table tbody th span {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  color: #8a7a66;
+  letter-spacing: 0.4px;
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+.bws-table td { color: #4a4a4a; }
+
+.bws-compare__note {
+  margin: 22px 0 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #4a4a4a;
+  border-left: 3px solid #B87333;
+  padding-left: 16px;
+}
+
+/* ---------- Section 3 — Pour picker ---------- */
+.bws-pour {
+  background: #1b1309;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-pour__inner { max-width: 940px; margin: 0 auto; }
+
+.bws-pour .bws-title { color: #ffffff; }
+.bws-pour .bws-lede { color: #cdbfae; }
+
+.bws-pour__tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.bws-pour__tab {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(224, 164, 88, 0.3);
+  border-radius: 6px;
+  color: #e8dccb;
+  padding: 16px 10px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.bws-pour__tab:hover { background: rgba(255, 255, 255, 0.1); }
+
+.bws-pour__tab[aria-selected="true"] {
+  background: #B87333;
+  border-color: #B87333;
+  color: #ffffff;
+}
+
+.bws-pour__tab-icon {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.bws-pour__panel {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(224, 164, 88, 0.22);
+  border-radius: 8px;
+  padding: 30px 32px;
+}
+
+.bws-pour__panel[hidden] { display: none; }
+
+.bws-pour__panel h3 {
+  color: #E0A458;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.bws-pour__panel p {
+  color: #d9ccba;
+  font-size: 15.5px;
+  line-height: 1.78;
+  margin: 0 0 18px;
+}
+
+.bws-pour__picks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.bws-pour__picks li {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+  padding: 13px 15px;
+  color: #efe6da;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.bws-pour__picks strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14.5px;
+  margin-bottom: 3px;
+}
+
+/* ---------- Section 4 — The shelf ---------- */
+.bws-shelf {
+  background: #ffffff;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-shelf__inner { max-width: 1100px; margin: 0 auto; }
+
+.bws-shelf__grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 46px;
+  align-items: start;
+}
+
+.bws-shelf__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bws-shelf__row {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid #efeae2;
+}
+
+.bws-shelf__row:first-child { padding-top: 0; }
+.bws-shelf__row:last-child { border-bottom: none; padding-bottom: 0; }
+
+.bws-shelf__mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-top: 3px;
+  border: 2px solid #e2d7c6;
+}
+
+.bws-shelf__mark--deep { background: #5a3310; border-color: #5a3310; }
+.bws-shelf__mark--amber { background: #a35f1f; border-color: #a35f1f; }
+.bws-shelf__mark--copper { background: #c8863c; border-color: #c8863c; }
+.bws-shelf__mark--gold { background: #dbae62; border-color: #dbae62; }
+.bws-shelf__mark--pale { background: #ecd2a0; border-color: #ecd2a0; }
+.bws-shelf__mark--straw { background: #f4e5c4; border-color: #e0cba2; }
+
+.bws-shelf__name {
+  display: block;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 4px;
+}
+
+.bws-shelf__origin {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #B87333;
+  margin-bottom: 8px;
+}
+
+.bws-shelf__note {
+  display: block;
+  font-size: 15px;
+  line-height: 1.72;
+  color: #4a4a4a;
+  margin: 0;
+}
+
+.bws-shelf__aside {
+  position: sticky;
+  top: 100px;
+  background: #F9F7F4;
+  border: 1px solid #e8e2d8;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.bws-shelf__aside img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.bws-shelf__aside-body { padding: 22px 24px 26px; }
+
+.bws-shelf__aside-body h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 10px;
+}
+
+.bws-shelf__aside-body p {
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: #4a4a4a;
+  margin: 0 0 16px;
+}
+
+.bws-shelf__aside-link {
+  display: inline-block;
+  color: #B87333;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(184, 115, 51, 0.4);
+  padding-bottom: 2px;
+}
+.bws-shelf__aside-link:hover { border-bottom-color: #B87333; }
+
+/* ---------- Section 5 — What makes a good bourbon store ---------- */
+.bws-check {
+  background: #F9F7F4;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-check__inner { max-width: 1100px; margin: 0 auto; }
+
+.bws-check__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.bws-check__item {
+  background: #ffffff;
+  border: 1px solid #e8e2d8;
+  border-radius: 8px;
+  padding: 24px 26px;
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.bws-check__tick {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(184, 115, 51, 0.12);
+  color: #B87333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.bws-check__item h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 5px 0 8px;
+}
+
+.bws-check__item p {
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: #4a4a4a;
+  margin: 0;
+}
+
+/* ---------- Section 6 — Visit ---------- */
+.bws-visit {
+  background: #ffffff;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-visit__inner { max-width: 1100px; margin: 0 auto; }
+
+.bws-visit__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: stretch;
+}
+
+.bws-visit__card {
+  background: #2a1d10;
+  border-radius: 8px;
+  padding: 34px 36px;
+  color: #efe6da;
+}
+
+.bws-visit__card h3 {
+  color: #E0A458;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.bws-visit__row {
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0 0 14px;
+  color: #d9ccba;
+}
+
+.bws-visit__row strong { color: #ffffff; }
+
+.bws-visit__row a { color: #E0A458; text-decoration: none; }
+.bws-visit__row a:hover { text-decoration: underline; }
+
+.bws-visit__divider {
+  height: 1px;
+  background: rgba(224, 164, 88, 0.25);
+  margin: 22px 0;
+  border: none;
+}
+
+.bws-visit__map {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e8e2d8;
+  min-height: 340px;
+}
+
+.bws-visit__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  border: 0;
+}
+
+/* ---------- Section 7 — FAQ ---------- */
+.bws-faq {
+  background: #F9F7F4;
+  padding: 84px 24px;
+  scroll-margin-top: 90px;
+}
+
+.bws-faq__inner { max-width: 820px; margin: 0 auto; }
+
+.bws-faq .faq-item {
+  background: #ffffff;
+  border: 1px solid #e8e2d8;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.bws-faq .faq-question {
+  width: 100%;
+  appearance: none;
+  background: none;
+  border: none;
+  font-family: inherit;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.bws-faq .faq-question:hover { color: #B87333; }
+
+.bws-faq .faq-icon {
+  flex: 0 0 auto;
+  color: #B87333;
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.bws-faq .faq-item.is-open .faq-icon { transform: rotate(45deg); }
+
+.bws-faq .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.bws-faq .faq-answer p {
+  padding: 0 24px 22px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.78;
+  color: #4a4a4a;
+}
+
+/* ---------- Section 8 — CTA ---------- */
+.bws-cta {
+  background: #1b1309;
+  padding: 84px 24px;
+}
+
+.bws-cta__card {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.bws-cta__title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.22;
+  margin: 0 0 16px;
+}
+
+.bws-cta__title-accent { color: #E0A458; }
+
+.bws-cta__desc {
+  color: #cdbfae;
+  font-size: 16px;
+  line-height: 1.78;
+  margin: 0 0 30px;
+}
+
+.bws-cta__btns {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.bws-cta__btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.bws-cta__btn--filled {
+  background: #B87333;
+  color: #ffffff;
+  border: 1px solid #B87333;
+}
+.bws-cta__btn--filled:hover { background: #a2642b; border-color: #a2642b; }
+
+.bws-cta__btn--outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.58);
+}
+.bws-cta__btn--outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #ffffff; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991px) {
+  .bws-shelf__grid { grid-template-columns: 1fr; gap: 34px; }
+  .bws-shelf__aside { position: static; max-width: 420px; }
+  .bws-visit__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 767px) {
+  .bws-hero { min-height: 480px; padding: 0 20px; }
+  .bws-hero__inner { padding: 60px 0; }
+  .bws-hero__title { font-size: 32px; }
+  .bws-hero__desc { font-size: 15.5px; }
+  .bws-hero__btn,
+  .bws-cta__btn { width: 100%; text-align: center; }
+
+  .bws-compare,
+  .bws-pour,
+  .bws-shelf,
+  .bws-check,
+  .bws-visit,
+  .bws-faq,
+  .bws-cta { padding: 56px 20px; }
+
+  .bws-title,
+  .bws-cta__title { font-size: 26px; }
+  .bws-lede { font-size: 15.5px; margin-bottom: 28px; }
+
+  /* Table collapses to stacked cards */
+  .bws-table-wrap { overflow-x: visible; border: none; background: none; }
+  .bws-table { min-width: 0; font-size: 14px; }
+  .bws-table caption { padding: 0 0 16px; }
+  .bws-table thead { display: none; }
+  .bws-table tbody,
+  .bws-table tbody tr,
+  .bws-table tbody th,
+  .bws-table tbody td { display: block; width: auto; }
+
+  .bws-table tbody tr {
+    background: #ffffff;
+    border: 1px solid #e2dcd2;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 6px 0;
+  }
+  .bws-table tbody tr:nth-child(even) { background: #ffffff; }
+
+  .bws-table tbody th {
+    border-bottom: 1px solid #ece7df;
+    padding: 14px 18px;
+    white-space: normal;
+  }
+
+  .bws-table tbody td {
+    border-bottom: 1px solid #f4f0ea;
+    padding: 12px 18px;
+  }
+  .bws-table tbody tr td:last-child { border-bottom: none; }
+
+  .bws-table tbody td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #B87333;
+    margin-bottom: 5px;
+  }
+
+  .bws-pour__tabs { grid-template-columns: repeat(2, 1fr); }
+  .bws-pour__panel { padding: 24px 20px; }
+  .bws-check__grid { grid-template-columns: 1fr; }
+  .bws-visit__card { padding: 28px 24px; }
+  .bws-faq .faq-question { font-size: 15px; padding: 17px 18px; }
+  .bws-faq .faq-answer p { padding: 0 18px 20px; font-size: 14.5px; }
+}
