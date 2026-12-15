@@ -5,6 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Liquor Store Murfreesboro TN | CNG Wine & Spirits | Fine Wines, Spirits & Craft Beer</title>
   <meta name="description" content="CNG Wine & Spirits — liquor store in Murfreesboro, TN at 2750 S Rutherford Blvd, Murfreesboro, TN 37130. Open Mon–Sat 8 AM–11 PM, Sun 10 AM–10 PM. Fine wines, premium spirits, craft beer. DoorDash & Uber Eats delivery available. Call (615) 895-8777.">
+  <link rel="canonical" href="https://cngliquors.com/liquor-store-murfreesboro.html">
+  <meta name="geo.region" content="US-TN">
+  <meta name="geo.placename" content="Murfreesboro, Tennessee">
+  <meta name="geo.position" content="35.8462;-86.3907">
+  <meta name="ICBM" content="35.8462, -86.3907">
+  <meta property="og:type" content="business.business">
+  <meta property="og:site_name" content="CNG Wine &amp; Spirits">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Liquor Store in Murfreesboro, TN | CNG Wine &amp; Spirits">
+  <meta property="og:description" content="A full-range liquor store in Murfreesboro, TN: wine, spirits, craft beer and champagne at 2750 S Rutherford Blvd. Open 7 days with free parking.">
+  <meta property="og:url" content="https://cngliquors.com/liquor-store-murfreesboro.html">
+  <meta property="og:image" content="https://cngliquors.com/image/CNG-hero.png">
+  <meta property="og:image:alt" content="CNG Wine &amp; Spirits, Murfreesboro TN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Liquor Store in Murfreesboro, TN | CNG Wine &amp; Spirits">
+  <meta name="twitter:description" content="A full-range liquor store in Murfreesboro, TN: wine, spirits, craft beer and champagne at 2750 S Rutherford Blvd. Open 7 days with free parking.">
+  <meta name="twitter:image" content="https://cngliquors.com/image/CNG-hero.png">
+  <meta name="theme-color" content="#1A1A1A">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="images/cnglogo.svg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
@@ -568,7 +586,7 @@
     </div>
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
   <script>
     (function() {
       document.querySelectorAll('.lsm-faq .faq-question').forEach(function(q) {
@@ -581,13 +599,16 @@
             el.classList.remove('is-open');
             var a = el.querySelector('.faq-answer');
             var i = el.querySelector('.faq-icon');
+            var fq = el.querySelector('.faq-question');
             if (a) a.style.maxHeight = null;
             if (i) i.style.transform = 'rotate(0deg)';
+            if (fq) fq.setAttribute('aria-expanded', 'false');
           });
           if (!isOpen) {
             item.classList.add('is-open');
             if (answer) answer.style.maxHeight = answer.scrollHeight + 'px';
             if (icon) icon.style.transform = 'rotate(45deg)';
+            this.setAttribute('aria-expanded', 'true');
           }
         });
       });

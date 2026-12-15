@@ -5,6 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CNG Wine & Spirits | Liquor Store in Murfreesboro, TN | Fine Wines, Spirits & Craft Beer</title>
   <meta name="description" content="CNG Wine & Spirits — Murfreesboro's premier liquor store at 2750 S Rutherford Blvd, Murfreesboro, TN 37130. Open Mon–Sat 8 AM–11 PM, Sun 10 AM–10 PM. Fine wines, premium spirits, craft beer, champagne. DoorDash & Uber Eats delivery. Call (615) 895-8777.">
+  <link rel="canonical" href="https://cngliquors.com/">
+  <meta name="geo.region" content="US-TN">
+  <meta name="geo.placename" content="Murfreesboro, Tennessee">
+  <meta name="geo.position" content="35.8462;-86.3907">
+  <meta name="ICBM" content="35.8462, -86.3907">
+  <meta property="og:type" content="business.business">
+  <meta property="og:site_name" content="CNG Wine &amp; Spirits">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="CNG Wine &amp; Spirits | Liquor Store in Murfreesboro, TN">
+  <meta property="og:description" content="Fine wines, premium spirits and craft beer at 2750 S Rutherford Blvd, Murfreesboro, TN. Open 7 days, free parking, delivery via DoorDash and Uber Eats.">
+  <meta property="og:url" content="https://cngliquors.com/">
+  <meta property="og:image" content="https://cngliquors.com/image/CNG-hero.png">
+  <meta property="og:image:alt" content="CNG Wine &amp; Spirits, Murfreesboro TN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CNG Wine &amp; Spirits | Liquor Store in Murfreesboro, TN">
+  <meta name="twitter:description" content="Fine wines, premium spirits and craft beer at 2750 S Rutherford Blvd, Murfreesboro, TN. Open 7 days, free parking, delivery via DoorDash and Uber Eats.">
+  <meta name="twitter:image" content="https://cngliquors.com/image/CNG-hero.png">
+  <meta name="theme-color" content="#1A1A1A">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="images/cnglogo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -594,13 +612,16 @@
                 el.classList.remove('is-open');
                 var a = el.querySelector('.faq-answer');
                 var i = el.querySelector('.faq-icon');
+                var q = el.querySelector('.faq-question');
                 if (a) a.style.maxHeight = null;
                 if (i) i.style.transform = 'rotate(0deg)';
+                if (q) q.setAttribute('aria-expanded', 'false');
               });
               if (!isOpen) {
                 item.classList.add('is-open');
                 if (answer) answer.style.maxHeight = answer.scrollHeight + 'px';
                 if (icon) icon.style.transform = 'rotate(45deg)';
+                this.setAttribute('aria-expanded', 'true');
               }
             });
           });
@@ -854,6 +875,6 @@
     </div>
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

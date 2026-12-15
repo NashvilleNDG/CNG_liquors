@@ -9244,7 +9244,7 @@ a.hero-card:hover {
 
 .bws-eyebrow {
   display: block;
-  color: #B87333;
+  color: #8A561F;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 3px;
@@ -9363,7 +9363,7 @@ a.hero-card:hover {
 
 .bws-hero__btn--filled {
   background: #B87333;
-  color: #ffffff;
+  color: #1A1A1A;
   border: 1px solid #B87333;
 }
 .bws-hero__btn--filled:hover { background: #a2642b; border-color: #a2642b; }
@@ -9457,7 +9457,7 @@ a.hero-card:hover {
   font-size: 14.5px;
   line-height: 1.75;
   color: #4a4a4a;
-  border-left: 3px solid #B87333;
+  border-left: 3px solid #8A561F;
   padding-left: 16px;
 }
 
@@ -9500,8 +9500,8 @@ a.hero-card:hover {
 
 .bws-pour__tab[aria-selected="true"] {
   background: #B87333;
-  border-color: #B87333;
-  color: #ffffff;
+  border-color: #8A561F;
+  color: #1A1A1A;
 }
 
 .bws-pour__tab-icon {
@@ -9620,7 +9620,7 @@ a.hero-card:hover {
   font-weight: 700;
   letter-spacing: 1.4px;
   text-transform: uppercase;
-  color: #B87333;
+  color: #8A561F;
   margin-bottom: 8px;
 }
 
@@ -9666,14 +9666,14 @@ a.hero-card:hover {
 
 .bws-shelf__aside-link {
   display: inline-block;
-  color: #B87333;
+  color: #8A561F;
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
   border-bottom: 1px solid rgba(184, 115, 51, 0.4);
   padding-bottom: 2px;
 }
-.bws-shelf__aside-link:hover { border-bottom-color: #B87333; }
+.bws-shelf__aside-link:hover { border-bottom-color: #8A561F; }
 
 /* ---------- Section 5 — What makes a good bourbon store ---------- */
 .bws-check {
@@ -9706,7 +9706,7 @@ a.hero-card:hover {
   height: 34px;
   border-radius: 50%;
   background: rgba(184, 115, 51, 0.12);
-  color: #B87333;
+  color: #8A561F;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -9828,11 +9828,11 @@ a.hero-card:hover {
   line-height: 1.5;
 }
 
-.bws-faq .faq-question:hover { color: #B87333; }
+.bws-faq .faq-question:hover { color: #8A561F; }
 
 .bws-faq .faq-icon {
   flex: 0 0 auto;
-  color: #B87333;
+  color: #8A561F;
   font-size: 20px;
   line-height: 1;
   transition: transform 0.25s ease;
@@ -9903,7 +9903,7 @@ a.hero-card:hover {
 
 .bws-cta__btn--filled {
   background: #B87333;
-  color: #ffffff;
+  color: #1A1A1A;
   border: 1px solid #B87333;
 }
 .bws-cta__btn--filled:hover { background: #a2642b; border-color: #a2642b; }
@@ -9980,7 +9980,7 @@ a.hero-card:hover {
     font-weight: 700;
     letter-spacing: 1.4px;
     text-transform: uppercase;
-    color: #B87333;
+    color: #8A561F;
     margin-bottom: 5px;
   }
 
@@ -9998,7 +9998,7 @@ a.hero-card:hover {
 
 .ptw-eyebrow {
   display: block;
-  color: #9C7C38;
+  color: #7A6134;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 3.2px;
@@ -10092,7 +10092,7 @@ a.hero-card:hover {
 
 .ptw-hero__btn--filled {
   background: #9C7C38;
-  color: #ffffff;
+  color: #14110D;
   border: 1px solid #9C7C38;
 }
 .ptw-hero__btn--filled:hover { background: #866a2e; border-color: #866a2e; }
@@ -10109,7 +10109,7 @@ a.hero-card:hover {
   background: #FBF8F1;
   border-radius: 6px;
   padding: 30px 32px;
-  border-top: 4px solid #9C7C38;
+  border-top: 4px solid #7A6134;
 }
 
 .ptw-answer__label {
@@ -10118,7 +10118,7 @@ a.hero-card:hover {
   font-weight: 700;
   letter-spacing: 2.2px;
   text-transform: uppercase;
-  color: #9C7C38;
+  color: #7A6134;
   margin-bottom: 12px;
 }
 
@@ -10181,7 +10181,7 @@ a.hero-card:hover {
   font-weight: 700;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: #9C7C38;
+  color: #7A6134;
   margin-bottom: 14px;
 }
 
@@ -10226,7 +10226,7 @@ a.hero-card:hover {
   width: 19px;
   height: 19px;
   border-radius: 50%;
-  background: #9C7C38;
+  background: #7A6134;
   color: #ffffff;
   font-size: 10.5px;
   font-weight: 700;
@@ -10271,7 +10271,7 @@ a.hero-card:hover {
   height: 30px;
   border-radius: 50%;
   border: 1.5px solid #9C7C38;
-  color: #9C7C38;
+  color: #7A6134;
   font-size: 13px;
   font-weight: 700;
   display: flex;
@@ -10340,7 +10340,7 @@ a.hero-card:hover {
   height: 26px;
   border-radius: 50%;
   background: rgba(156, 124, 56, 0.13);
-  color: #9C7C38;
+  color: #7A6134;
   font-size: 13px;
   font-weight: 700;
   display: flex;
@@ -10366,13 +10366,13 @@ a.hero-card:hover {
   font-size: 15px;
   line-height: 1.78;
   color: #4b463d;
-  border-left: 3px solid #9C7C38;
+  border-left: 3px solid #7A6134;
   padding-left: 18px;
   margin: 0;
   max-width: 820px;
 }
 
-.ptw-origin__note a { color: #9C7C38; font-weight: 600; }
+.ptw-origin__note a { color: #7A6134; font-weight: 600; }
 
 /* ---------- Section 4 — Tier ladder ---------- */
 .ptw-tiers {
@@ -10497,7 +10497,7 @@ a.hero-card:hover {
   margin: 0;
 }
 
-.ptw-buy__card a { color: #9C7C38; font-weight: 600; text-decoration: none; }
+.ptw-buy__card a { color: #7A6134; font-weight: 600; text-decoration: none; }
 .ptw-buy__card a:hover { text-decoration: underline; }
 
 .ptw-buy__nap {
@@ -10566,11 +10566,11 @@ a.hero-card:hover {
   line-height: 1.5;
 }
 
-.ptw-faq .faq-question:hover { color: #9C7C38; }
+.ptw-faq .faq-question:hover { color: #7A6134; }
 
 .ptw-faq .faq-icon {
   flex: 0 0 auto;
-  color: #9C7C38;
+  color: #7A6134;
   font-size: 21px;
   line-height: 1;
   transition: transform 0.25s ease;
@@ -10633,7 +10633,7 @@ a.hero-card:hover {
 
 .ptw-cta__btn--filled {
   background: #9C7C38;
-  color: #ffffff;
+  color: #14110D;
   border: 1px solid #9C7C38;
 }
 .ptw-cta__btn--filled:hover { background: #866a2e; border-color: #866a2e; }

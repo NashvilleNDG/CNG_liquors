@@ -131,9 +131,52 @@
   /* ==========================================================================
      Run on DOM ready
      ========================================================================== */
+  /* ==========================================================================
+     Top bar "Open Today" line
+     Was hardcoded to 8 AM - 11 PM, which is wrong every Sunday.
+     Store hours are Mon-Sat 8 AM-11 PM, Sun 10 AM-10 PM, read in store time.
+     ========================================================================== */
+  function initTopBarHours() {
+    var el = document.querySelector('.top-bar__hours');
+    if (!el) return;
+
+    var day;
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Chicago',
+        weekday: 'short'
+      }).formatToParts(new Date());
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === 'weekday') day = parts[i].value;
+      }
+    } catch (e) {
+      return; // leave the server-rendered text alone if Intl is unavailable
+    }
+    if (!day) return;
+
+    var line = (day === 'Sun') ? 'Open Today: 10 AM \u2013 10 PM' : 'Open Today: 8 AM \u2013 11 PM';
+    var textNode = null;
+    for (var n = 0; n < el.childNodes.length; n++) {
+      if (el.childNodes[n].nodeType === 3 && el.childNodes[n].nodeValue.indexOf('Open Today') > -1) {
+        textNode = el.childNodes[n];
+      }
+    }
+    if (textNode) {
+      textNode.nodeValue = ' ' + line;
+      el.setAttribute('data-hours-day', day); // observable proof this ran
+    }
+  }
+
   function init() {
+    // Guard: if this file is included twice, or init is reached twice, every
+    // addEventListener below would be bound twice. For the hamburger that means
+    // one tap calls toggleMenu() twice and the menu never opens.
+    if (window.__cngMainInit) return;
+    window.__cngMainInit = true;
+
     initMobileMenu();
     initFaqAccordion();
+    initTopBarHours();
   }
 
   if (document.readyState === 'loading') {
@@ -159,7 +202,10 @@
   var hasEnoughVisits = visitCount >= 5;
   var neverShown = !lastShown;
   var cooldownExpired = lastShown && (now - parseInt(lastShown, 10)) >= fiveMinutes;
-  var shouldShow = isNewSession || hasEnoughVisits || neverShown || cooldownExpired;
+  // Previously these were ORed together, so a new session alone - or simply
+  // never having shown it - was enough, and the popup fired on nearly every
+  // load. Google treats that as an intrusive interstitial on mobile.
+  var shouldShow = isNewSession && hasEnoughVisits && (neverShown || cooldownExpired);
 
   if (shouldShow) {
     setTimeout(function() {
