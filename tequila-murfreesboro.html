@@ -17,16 +17,20 @@
   <meta property="og:title" content="Tequila Near Me in Murfreesboro, TN | CNG Wine &amp; Spirits">
   <meta property="og:description" content="Casamigos, Patr&oacute;n, Don Julio 1942, Espol&ograve;n, Teremana, Cazadores, Lunazul, 818 and La Gritona across blanco, reposado and a&ntilde;ejo. 2750 S Rutherford Blvd, open 7 days.">
   <meta property="og:url" content="https://cngliquors.com/tequila-murfreesboro.html">
-  <meta property="og:image" content="https://cngliquors.com/image/cocktail.jpg">
-  <meta property="og:image:alt" content="Cocktail at CNG Wine &amp; Spirits, Murfreesboro TN">
+  <meta property="og:image" content="https://cngliquors.com/image/tequila-hero-og.jpg">
+  <meta property="og:image:alt" content="Blue agave fields at sunset in Tequila, Mexico">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tequila Near Me in Murfreesboro, TN | CNG Wine &amp; Spirits">
   <meta name="twitter:description" content="Casamigos, Patr&oacute;n, Don Julio 1942, Espol&ograve;n, Teremana and more, blanco through extra a&ntilde;ejo. 2750 S Rutherford Blvd.">
-  <meta name="twitter:image" content="https://cngliquors.com/image/cocktail.jpg">
+  <meta name="twitter:image" content="https://cngliquors.com/image/tequila-hero-og.jpg">
   <meta name="theme-color" content="#2B1A16">
-  <link rel="preload" as="image" href="image/selection-hero.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/svg+xml" href="images/cnglogo.svg">
+  <link rel="preload" as="image" href="image/tequila-hero.webp" fetchpriority="high" media="(min-width: 800px)">
+  <link rel="preload" as="image" href="image/tequila-hero-800.webp" fetchpriority="high" media="(max-width: 799px)">
+  <link rel="preload" href="fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
@@ -55,7 +59,7 @@
   <header class="header">
     <div class="header__inner">
       <a href="index.html" class="header__logo">
-        <img src="images/cnglogo.svg" alt="CNG Liquors" width="120" height="40">
+        <img src="images/cnglogo.webp" alt="CNG Wine &amp; Spirits" width="50" height="50" decoding="async">
       </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html" class="nav__link">Home</a>
@@ -110,6 +114,8 @@
         <span class="tqa-eyebrow">Time in the barrel is the whole classification</span>
         <h2 class="tqa-title">Blanco, Reposado, A&ntilde;ejo &mdash; What Is the Difference?</h2>
         <p class="tqa-lede">Tequila's categories are defined purely by time in oak &mdash; nothing else changes between them. Four words, and the shelf makes sense. The colour shown is roughly the colour in the glass.</p>
+
+        <img class="tqa-age__photo" src="image/tequila-barrels.webp" alt="Rows of oak barrels aging in a cellar" width="1400" height="460" loading="lazy" decoding="async">
 
         <div class="tqa-age__axis" aria-hidden="true">
           <span class="tqa-age__tick">Under 2 months</span>
@@ -234,18 +240,7 @@
             <h2 class="tqa-title">Why Does Cheap Tequila Give You a Headache?</h2>
         <p class="tqa-lede">Usually because it is not entirely tequila. Mexican law lets up to 49% of the sugars come from somewhere other than agave &mdash; cane sugar, most often. One phrase on the label separates the two.</p>
           </div>
-          <svg class="tqa-agave__motif" viewBox="0 0 120 120" role="img" aria-label="Illustration of a blue agave plant">
-            <g fill="none" stroke="#9A4426" stroke-width="2.6" stroke-linejoin="round">
-              <path d="M60 112 L60 40 L54 22 L60 36 Z"/>
-              <path d="M60 112 L44 48 L30 30 L46 50 Z"/>
-              <path d="M60 112 L76 48 L90 30 L74 50 Z"/>
-              <path d="M60 112 L30 62 L10 52 L32 66 Z"/>
-              <path d="M60 112 L90 62 L110 52 L88 66 Z"/>
-              <path d="M60 112 L26 84 L6 84 L28 88 Z"/>
-              <path d="M60 112 L94 84 L114 84 L92 88 Z"/>
-            </g>
-            <path d="M60 112 m-13 0 a13 5 0 1 0 26 0 a13 5 0 1 0 -26 0" fill="#9A4426" opacity="0.14"/>
-          </svg>
+          <img class="tqa-agave__photo" src="image/tequila-agave.webp" alt="Blue Weber agave plant, close up on its spiked leaves" width="480" height="580" loading="lazy" decoding="async">
         </div>
 
         <div class="tqa-split">
@@ -399,7 +394,7 @@
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="images/cnglogo.svg" alt="CNG Wine &amp; Spirits" class="footer__logo-img" width="100" height="100">
+        <img src="images/cnglogo.webp" alt="CNG Wine &amp; Spirits" class="footer__logo-img" width="100" height="100">
         <p class="footer__tagline">Your premier destination for fine wines, premium spirits, and craft beers in Murfreesboro, Tennessee.</p>
       </div>
       <div class="footer__col">
@@ -482,7 +477,7 @@
     "url": "https://cngliquors.com/tequila-murfreesboro.html",
     "telephone": "+16158958777",
     "email": "cngliquors@gmail.com",
-    "image": "https://cngliquors.com/image/cocktail.jpg",
+    "image": "https://cngliquors.com/image/tequila-hero-og.jpg",
     "currenciesAccepted": "USD",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
     "priceRange": "$$",

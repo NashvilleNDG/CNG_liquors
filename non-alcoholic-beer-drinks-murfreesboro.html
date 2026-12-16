@@ -17,15 +17,20 @@
   <meta property="og:title" content="Non-Alcoholic Beer &amp; Drinks Near Me in Murfreesboro, TN | CNG Wine &amp; Spirits">
   <meta property="og:description" content="Corona Non-Alcoholic, Guinness 0, Busch NA, Beck's, Athletic Brewing, alcohol-removed wine and zero-proof spirits at 2750 S Rutherford Blvd, Murfreesboro. Open 7 days.">
   <meta property="og:url" content="https://cngliquors.com/non-alcoholic-beer-drinks-murfreesboro.html">
-  <meta property="og:image" content="https://cngliquors.com/image/beer-glass.jpg">
-  <meta property="og:image:alt" content="Beer at CNG Wine &amp; Spirits, Murfreesboro TN">
+  <meta property="og:image" content="https://cngliquors.com/image/na-hero-og.jpg">
+  <meta property="og:image:alt" content="Two glasses of beer raised in a toast">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Non-Alcoholic Beer &amp; Drinks Near Me in Murfreesboro, TN">
   <meta name="twitter:description" content="Corona NA, Guinness 0, Busch NA, Athletic Brewing, alcohol-removed wine and zero-proof spirits. 2750 S Rutherford Blvd.">
-  <meta name="twitter:image" content="https://cngliquors.com/image/beer-glass.jpg">
+  <meta name="twitter:image" content="https://cngliquors.com/image/na-hero-og.jpg">
   <meta name="theme-color" content="#1C3A2E">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/svg+xml" href="images/cnglogo.svg">
+  <link rel="preload" href="fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="image/na-hero.webp" fetchpriority="high" media="(min-width: 800px)">
+  <link rel="preload" as="image" href="image/na-hero-800.webp" fetchpriority="high" media="(max-width: 799px)">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
@@ -54,7 +59,7 @@
   <header class="header">
     <div class="header__inner">
       <a href="index.html" class="header__logo">
-        <img src="images/cnglogo.svg" alt="CNG Liquors" width="120" height="40">
+        <img src="images/cnglogo.webp" alt="CNG Wine &amp; Spirits" width="50" height="50" decoding="async">
       </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html" class="nav__link">Home</a>
@@ -111,6 +116,7 @@
         <div class="nab-shelf__grid">
 
           <div class="nab-panel nab-panel--wide">
+            <img class="nab-panel__photo" src="image/na-beer.webp" alt="Chilled unopened cans seen from above" width="1400" height="255" loading="lazy" decoding="async">
             <div class="nab-panel__head">
               <h3 class="nab-panel__name">Non-alcoholic beer</h3>
               <span class="nab-panel__kind">Lagers &middot; IPAs &middot; Stout &middot; Wheat</span>
@@ -135,6 +141,7 @@
           </div>
 
           <div class="nab-panel">
+            <img class="nab-panel__photo" src="image/na-wine.webp" alt="White wine poured into a row of glasses" width="900" height="335" loading="lazy" decoding="async">
             <div class="nab-panel__head">
               <h3 class="nab-panel__name">Alcohol-removed wine</h3>
               <span class="nab-panel__kind">Fre</span>
@@ -155,6 +162,7 @@
           </div>
 
           <div class="nab-panel">
+            <img class="nab-panel__photo" src="image/na-zeroproof.webp" alt="Two clear drinks in cut-glass tumblers with a herb garnish" width="900" height="335" loading="lazy" decoding="async">
             <div class="nab-panel__head">
               <h3 class="nab-panel__name">Zero-proof spirits</h3>
               <span class="nab-panel__kind">For mixing</span>
@@ -173,6 +181,7 @@
           </div>
 
           <div class="nab-panel nab-panel--wide">
+            <img class="nab-panel__photo" src="image/na-mixers.webp" alt="Mocktails being built with citrus and mixers" width="1400" height="255" loading="lazy" decoding="async">
             <div class="nab-panel__head">
               <h3 class="nab-panel__name">Mixers &amp; mocktail bases</h3>
               <span class="nab-panel__kind">Stirrings &middot; Barritts</span>
@@ -419,7 +428,7 @@
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="images/cnglogo.svg" alt="CNG Wine &amp; Spirits" class="footer__logo-img" width="100" height="100">
+        <img src="images/cnglogo.webp" alt="CNG Wine &amp; Spirits" class="footer__logo-img" width="100" height="100">
         <p class="footer__tagline">Your premier destination for fine wines, premium spirits, and craft beers in Murfreesboro, Tennessee.</p>
       </div>
       <div class="footer__col">
@@ -504,7 +513,7 @@
     "url": "https://cngliquors.com/non-alcoholic-beer-drinks-murfreesboro.html",
     "telephone": "+16158958777",
     "email": "cngliquors@gmail.com",
-    "image": "https://cngliquors.com/image/beer-glass.jpg",
+    "image": "https://cngliquors.com/image/na-hero-og.jpg",
     "currenciesAccepted": "USD",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
     "priceRange": "$$",

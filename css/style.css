@@ -4,6 +4,30 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
+   Playfair Display (self-hosted, SIL Open Font License 1.1)
+   One variable WOFF2 per subset covers every weight we use (600 and 700),
+   so the whole site's display face costs a single request. unicode-range
+   keeps latin-ext off the wire unless a page actually needs an accent.
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../fonts/playfair-display-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../fonts/playfair-display-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* --------------------------------------------------------------------------
    CSS Custom Properties (Design Tokens)
    -------------------------------------------------------------------------- */
 :root {
@@ -514,7 +538,10 @@ body.menu-open {
    Hero
    -------------------------------------------------------------------------- */
 .hero {
-  width: 100vw;
+  /* 100vw includes the scrollbar, so on any browser with a space-taking
+     scrollbar (Windows/Linux Chrome) the home hero was 15px wider than its
+     viewport and put a horizontal scrollbar on the page. */
+  width: 100%;
   min-height: 100vh;
   position: relative;
   overflow: hidden;
@@ -1013,7 +1040,7 @@ a.hero-card:hover {
 }
 
 .collection-section__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   font-size: 56px;
   font-weight: 700;
@@ -1100,7 +1127,7 @@ a.hero-card:hover {
 }
 
 .collection-card__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 22px;
   font-weight: 700;
   color: #ffffff;
@@ -1159,7 +1186,7 @@ a.hero-card:hover {
 }
 
 .delivery-intro__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   font-size: 56px;
   font-weight: 700;
@@ -1262,7 +1289,7 @@ a.hero-card:hover {
 }
 
 .delivery-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 56px;
   font-weight: 800;
@@ -1313,7 +1340,7 @@ a.hero-card:hover {
 }
 
 .delivery-partner__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 36px;
   font-weight: 700;
   color: #1a1a1a;
@@ -1381,7 +1408,7 @@ a.hero-card:hover {
 }
 
 .delivery-partner-card__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: white;
   font-size: 24px;
   font-weight: 700;
@@ -1437,7 +1464,7 @@ a.hero-card:hover {
 }
 
 .delivery-why__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -1503,7 +1530,7 @@ a.hero-card:hover {
 }
 
 .delivery-how__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -1569,7 +1596,7 @@ a.hero-card:hover {
 }
 
 .delivery-important__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 28px;
   font-weight: 700;
   color: white;
@@ -1625,7 +1652,7 @@ a.hero-card:hover {
 }
 
 .delivery-instore__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 32px;
   font-weight: 700;
   color: #1a1a1a;
@@ -1968,7 +1995,7 @@ a.hero-card:hover {
   right: 20px;
   color: #E8E4E0;
   font-size: 80px;
-  font-family: Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
   line-height: 1;
   z-index: 0;
 }
@@ -3414,7 +3441,7 @@ a.hero-card:hover {
 }
 
 .about-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 56px;
   font-weight: 800;
@@ -3460,7 +3487,7 @@ a.hero-card:hover {
 }
 
 .about-welcome__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 36px;
   font-weight: 700;
   color: #1a1a1a;
@@ -3518,7 +3545,7 @@ a.hero-card:hover {
 }
 
 .about-values__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -3560,7 +3587,7 @@ a.hero-card:hover {
 }
 
 .about-values-card__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 17px;
   font-weight: 700;
   color: #1a1a1a;
@@ -3604,7 +3631,7 @@ a.hero-card:hover {
 }
 
 .about-reasons__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 36px;
   font-weight: 700;
@@ -3675,7 +3702,7 @@ a.hero-card:hover {
 }
 
 .about-visit__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 42px;
   font-weight: 700;
   color: #1a1a1a;
@@ -3874,7 +3901,7 @@ a.hero-card:hover {
   font-size: 56px;
   font-weight: 800;
   line-height: 1.1;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin: 0;
 }
 
@@ -3899,7 +3926,7 @@ a.hero-card:hover {
 .contact-main__heading {
   font-size: 24px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 20px;
 }
@@ -4098,7 +4125,7 @@ a.hero-card:hover {
 .contact-form-card__title {
   font-size: 22px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0;
 }
@@ -4305,7 +4332,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 56px;
   font-weight: 800;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   line-height: 1.1;
   margin: 0 0 16px;
 }
@@ -4375,7 +4402,7 @@ a.hero-card:hover {
 .lsm-why__title {
   font-size: 38px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 48px;
 }
@@ -4450,7 +4477,7 @@ a.hero-card:hover {
 .lsm-local__title {
   font-size: 38px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 24px;
   white-space: normal;
@@ -4493,7 +4520,7 @@ a.hero-card:hover {
 .lsm-selection__title {
   font-size: 42px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 16px;
 }
@@ -4558,7 +4585,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 20px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin: 0 0 4px;
 }
 
@@ -4595,7 +4622,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 38px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin: 0 0 48px;
 }
 
@@ -4643,7 +4670,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 20px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin: 0 0 8px;
 }
 
@@ -4681,7 +4708,7 @@ a.hero-card:hover {
 .lsm-delivery__title {
   font-size: 38px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 48px;
 }
@@ -4705,7 +4732,7 @@ a.hero-card:hover {
 .lsm-delivery-card__title {
   font-size: 20px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 16px;
 }
@@ -4795,7 +4822,7 @@ a.hero-card:hover {
 .lsm-contact__title {
   font-size: 40px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 56px;
   letter-spacing: -0.02em;
@@ -4918,7 +4945,7 @@ a.hero-card:hover {
 .lsm-faq__title {
   font-size: 38px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #1a1a1a;
   margin: 0 0 48px;
 }
@@ -5103,7 +5130,7 @@ a.hero-card:hover {
 }
 
 .page-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 56px;
   font-weight: 800;
@@ -5218,7 +5245,7 @@ a.hero-card:hover {
 }
 
 .selection-category-row__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 26px;
   font-weight: 700;
   color: #1a1a1a;
@@ -5300,7 +5327,7 @@ a.hero-card:hover {
 }
 
 .selection-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 32px;
   font-weight: 700;
   color: #1a1a1a;
@@ -5499,7 +5526,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 32px;
   font-weight: 700;
-  font-family: Georgia, 'Playfair Display', serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin: 0 0 16px 0;
   line-height: 1.2;
 }
@@ -5568,7 +5595,7 @@ a.hero-card:hover {
   color: #C9A84C;
   font-size: 28px;
   font-weight: 700;
-  font-family: Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
   margin-bottom: 12px;
 }
 
@@ -5666,7 +5693,7 @@ a.hero-card:hover {
 }
 
 .wsm-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 60px;
   font-weight: 800;
@@ -5779,7 +5806,7 @@ a.hero-card:hover {
 }
 
 .wsm-intro__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 36px;
   font-weight: 700;
   color: #1a1a1a;
@@ -5849,7 +5876,7 @@ a.hero-card:hover {
 }
 
 .wsm-section__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 40px;
   font-weight: 700;
   color: #1a1a1a;
@@ -5895,7 +5922,7 @@ a.hero-card:hover {
 }
 
 .wsm-style-card__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 21px;
   font-weight: 700;
   color: #1a1a1a;
@@ -5944,7 +5971,7 @@ a.hero-card:hover {
 }
 
 .wsm-regions__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 40px;
   font-weight: 700;
   color: #ffffff;
@@ -5987,7 +6014,7 @@ a.hero-card:hover {
   color: #ffffff;
   font-size: 17px;
   font-weight: 700;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
 }
 
 .wsm-region__country {
@@ -6120,7 +6147,7 @@ a.hero-card:hover {
 }
 
 .wsm-tier__price {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 30px;
   font-weight: 700;
   color: #1a1a1a;
@@ -6228,7 +6255,7 @@ a.hero-card:hover {
 }
 
 .wsm-visit-card__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 21px;
   font-weight: 700;
   color: #ffffff;
@@ -6358,7 +6385,7 @@ a.hero-card:hover {
 }
 
 .wsm-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 42px;
   font-weight: 700;
@@ -6534,7 +6561,7 @@ a.hero-card:hover {
 }
 
 .lsn-title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -6608,7 +6635,7 @@ a.hero-card:hover {
 }
 
 .lsn-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 56px;
   font-weight: 800;
@@ -7002,7 +7029,7 @@ a.hero-card:hover {
 }
 
 .lsn-deliver__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 26px;
   font-weight: 700;
   color: #1a1a1a;
@@ -7136,7 +7163,7 @@ a.hero-card:hover {
 }
 
 .lsn-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 38px;
   font-weight: 700;
@@ -7469,7 +7496,7 @@ a.hero-card:hover {
 .ped-eyebrow--light { color: #C9A84C; }
 
 .ped-title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -7546,7 +7573,7 @@ a.hero-card:hover {
 }
 
 .ped-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 52px;
   font-weight: 800;
@@ -7689,7 +7716,7 @@ a.hero-card:hover {
 
 .ped-calc__result-value {
   color: #C9A84C;
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 26px;
   font-weight: 700;
   white-space: nowrap;
@@ -7801,7 +7828,7 @@ a.hero-card:hover {
 .ped-event:nth-child(3n) { border-top-color: #1a1510; }
 
 .ped-event__name {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 19px;
   font-weight: 700;
   color: #1a1a1a;
@@ -7940,7 +7967,7 @@ a.hero-card:hover {
 .ped-compare__card--pick { background: #7B1D2E; border-color: #7B1D2E; }
 
 .ped-compare__head {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 21px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8060,7 +8087,7 @@ a.hero-card:hover {
 }
 
 .ped-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 38px;
   font-weight: 700;
@@ -8156,7 +8183,7 @@ a.hero-card:hover {
 .ols-eyebrow--light { color: #C9A84C; }
 
 .ols-title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8220,7 +8247,7 @@ a.hero-card:hover {
 .ols-hero__content { max-width: 660px; }
 
 .ols-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 54px;
   font-weight: 800;
@@ -8323,7 +8350,7 @@ a.hero-card:hover {
 }
 
 .ols-now__big {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 34px;
   font-weight: 700;
@@ -8506,7 +8533,7 @@ a.hero-card:hover {
 .ols-run--sun .ols-run__icon { background: #B8860B; }
 
 .ols-run__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 21px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8550,7 +8577,7 @@ a.hero-card:hover {
 }
 
 .ols-after__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 24px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8623,7 +8650,7 @@ a.hero-card:hover {
 }
 
 .ols-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 38px;
   font-weight: 700;
@@ -8716,7 +8743,7 @@ a.hero-card:hover {
 .cbs-eyebrow--light { color: #E8B33C; }
 
 .cbs-title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 38px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8793,7 +8820,7 @@ a.hero-card:hover {
 }
 
 .cbs-hero__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 54px;
   font-weight: 800;
@@ -8922,7 +8949,7 @@ a.hero-card:hover {
 }
 
 .cbs-style__name {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 19px;
   font-weight: 700;
   color: #1a1a1a;
@@ -8975,7 +9002,7 @@ a.hero-card:hover {
 }
 
 .cbs-local__card-title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 20px;
   font-weight: 700;
   color: #ffffff;
@@ -9036,7 +9063,7 @@ a.hero-card:hover {
 .cbs-both__card--beer .cbs-both__label { color: #9a7008; }
 
 .cbs-both__head {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 21px;
   font-weight: 700;
   color: #1a1a1a;
@@ -9162,7 +9189,7 @@ a.hero-card:hover {
 }
 
 .cbs-cta__title {
-  font-family: Georgia, "Playfair Display", serif;
+  font-family: "Playfair Display", Georgia, serif;
   color: #ffffff;
   font-size: 38px;
   font-weight: 700;
@@ -9253,6 +9280,7 @@ a.hero-card:hover {
 }
 
 .bws-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 34px;
   font-weight: 700;
   color: #1A1A1A;
@@ -9325,6 +9353,7 @@ a.hero-card:hover {
 }
 
 .bws-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 46px;
   font-weight: 700;
   color: #ffffff;
@@ -9867,6 +9896,7 @@ a.hero-card:hover {
 }
 
 .bws-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 34px;
   font-weight: 700;
   color: #ffffff;
@@ -10007,6 +10037,7 @@ a.hero-card:hover {
 }
 
 .ptw-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 33px;
   font-weight: 700;
   color: #14110D;
@@ -10059,6 +10090,7 @@ a.hero-card:hover {
 }
 
 .ptw-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 44px;
   font-weight: 700;
   color: #ffffff;
@@ -10602,6 +10634,7 @@ a.hero-card:hover {
 .ptw-cta__card { max-width: 740px; margin: 0 auto; text-align: center; }
 
 .ptw-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 33px;
   font-weight: 700;
   color: #ffffff;
@@ -10703,6 +10736,7 @@ a.hero-card:hover {
 }
 
 .abf-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 33px;
   font-weight: 700;
   color: #16130F;
@@ -10743,6 +10777,7 @@ a.hero-card:hover {
 }
 
 .abf-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 44px;
   font-weight: 700;
   color: #ffffff;
@@ -11129,6 +11164,7 @@ a.hero-card:hover {
 }
 
 .abf-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 31px;
   font-weight: 700;
   color: #ffffff;
@@ -11234,6 +11270,7 @@ a.hero-card:hover {
 }
 
 .nab-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 33px;
   font-weight: 700;
   color: #16201B;
@@ -11251,11 +11288,36 @@ a.hero-card:hover {
 
 /* ---------- Section 1 — Hero ---------- */
 .nab-hero {
-  background: #1C3A2E;
+  background-color: #1C3A2E;
   background-image:
-    radial-gradient(ellipse at 85% 10%, rgba(107, 191, 148, 0.22) 0%, rgba(107, 191, 148, 0) 55%),
-    linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.25) 100%);
+    radial-gradient(ellipse at 85% 10%, rgba(107, 191, 148, 0.20) 0%, rgba(107, 191, 148, 0) 55%),
+    linear-gradient(100deg, rgba(14, 36, 26, 0.95) 0%, rgba(14, 36, 26, 0.88) 48%, rgba(14, 36, 26, 0.62) 100%),
+    url('../image/na-hero-800.webp');
+  background-size: auto, auto, cover;
+  background-position: center, center, center 45%;
+  background-repeat: no-repeat;
   padding: 76px 24px;
+}
+
+@media (min-width: 800px) {
+  .nab-hero {
+    background-image:
+      radial-gradient(ellipse at 85% 10%, rgba(107, 191, 148, 0.20) 0%, rgba(107, 191, 148, 0) 55%),
+      linear-gradient(100deg, rgba(14, 36, 26, 0.95) 0%, rgba(14, 36, 26, 0.88) 48%, rgba(14, 36, 26, 0.62) 100%),
+      url('../image/na-hero.webp');
+  }
+}
+
+.nab-panel__photo {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #EAF1ED;
+}
+
+@media (max-width: 700px) {
+  .nab-panel__photo { height: 150px; }
 }
 
 .nab-hero__inner { max-width: 1100px; margin: 0 auto; }
@@ -11274,6 +11336,7 @@ a.hero-card:hover {
 }
 
 .nab-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 44px;
   font-weight: 700;
   color: #ffffff;
@@ -11769,6 +11832,7 @@ a.hero-card:hover {
 .nab-cta__card { max-width: 740px; margin: 0 auto; text-align: center; }
 
 .nab-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 32px;
   font-weight: 700;
   color: #ffffff;
@@ -11907,6 +11971,7 @@ a.hero-card:hover {
 }
 
 .tqa-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 33px;
   font-weight: 700;
   color: #241714;
@@ -11947,6 +12012,7 @@ a.hero-card:hover {
 }
 
 .tqa-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 44px;
   font-weight: 700;
   color: #ffffff;
@@ -12318,6 +12384,7 @@ a.hero-card:hover {
 .tqa-cta__card { max-width: 740px; margin: 0 auto; text-align: center; }
 
 .tqa-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 32px;
   font-weight: 700;
   color: #ffffff;
@@ -12406,9 +12473,9 @@ a.hero-card:hover {
   transform: translateX(-50%);
   width: 100vw; height: 100%;
   z-index: 0;
-  background-image: url('../image/selection-hero.webp');
+  background-image: url('../image/tequila-hero-800.webp');
   background-size: cover;
-  background-position: center 38%;
+  background-position: center 42%;
 }
 
 .tqa-hero__scrim {
@@ -12448,16 +12515,779 @@ a.hero-card:hover {
 /* agave motif */
 .tqa-agave__head {
   display: grid;
-  grid-template-columns: 1fr 150px;
+  grid-template-columns: 1fr 220px;
   gap: 30px;
   align-items: start;
 }
 
-.tqa-agave__motif { width: 150px; height: auto; opacity: 0.9; }
+.tqa-agave__photo {
+  width: 100%;
+  max-width: 220px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  background: #F0EAE3;
+}
+
+.tqa-age__photo {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 26px 0 4px;
+  background: #F0EAE3;
+}
+
+@media (min-width: 800px) {
+  .tqa-hero__bg { background-image: url('../image/tequila-hero.webp'); }
+}
 
 @media (max-width: 767px) {
   .tqa-agave__head { grid-template-columns: 1fr; }
-  .tqa-agave__motif { width: 104px; justify-self: start; }
+  .tqa-agave__photo { max-width: 100%; height: 170px; justify-self: stretch; }
+  .tqa-age__photo { height: 170px; }
   .tqa-band__fig { padding: 18px 0 14px; }
   .tqa-bottle { width: 40px; }
+}
+
+/* ==========================================================================
+   Vodka page (.vka-) — vodka-murfreesboro.html
+   Cool palette, because every other category page on this site runs warm.
+   ink #15303B · accent #1B4A5C · muted #5A6B73 · cool panel #EFF4F7
+   All text pairs verified at 4.5:1 or better before shipping.
+   ========================================================================== */
+
+.vka-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.vka-wrap--narrow {
+  max-width: 820px;
+}
+
+.vka-eyebrow {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1B4A5C;
+  margin: 0 0 14px;
+}
+
+.vka-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.18;
+  color: #15303B;
+  margin: 0 0 20px;
+  letter-spacing: -0.4px;
+}
+
+.vka-title--light { color: #ffffff; }
+
+.vka-lead {
+  font-size: 18px;
+  line-height: 1.68;
+  color: #3B4D56;
+  margin: 0 0 22px;
+  max-width: 820px;
+}
+
+.vka-lead--light { color: #D8E3E8; }
+
+.vka-body {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #5A6B73;
+  margin: 0 0 22px;
+  max-width: 820px;
+}
+
+.vka-body--close { margin-top: 30px; }
+
+.vka-link {
+  color: #1B4A5C;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vka-link:hover { color: #133844; }
+
+.vka-link--light { color: #9FD0E0; }
+.vka-link--light:hover { color: #C8E6F1; }
+
+/* --- Buttons ------------------------------------------------------------ */
+
+.vka-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 26px;
+  border-radius: 4px;
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.vka-btn--solid {
+  background: #1B4A5C;
+  color: #ffffff;
+  border: 2px solid #1B4A5C;
+}
+
+.vka-btn--solid:hover {
+  background: #133844;
+  border-color: #133844;
+  color: #ffffff;
+}
+
+.vka-btn--ghost {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.65);
+}
+
+.vka-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+
+.vka-btn--ghost-dark {
+  color: #15303B;
+  border-color: #15303B;
+}
+
+.vka-btn--ghost-dark:hover {
+  background: #15303B;
+  color: #ffffff;
+}
+
+/* --- Hero --------------------------------------------------------------- */
+
+.vka-hero {
+  position: relative;
+  padding: 104px 24px 96px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.vka-hero__bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("../image/vodka-hero-800.webp");
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+
+@media (min-width: 800px) {
+  .vka-hero__bg { background-image: url("../image/vodka-hero.webp"); }
+}
+
+.vka-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(10, 26, 33, 0.93) 0%, rgba(10, 26, 33, 0.80) 46%, rgba(10, 26, 33, 0.55) 100%);
+  z-index: -1;
+}
+
+.vka-hero__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.vka-hero__eyebrow {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  color: #9FD0E0;
+  margin: 0 0 18px;
+}
+
+.vka-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: #ffffff;
+  margin: 0 0 20px;
+  letter-spacing: -0.6px;
+}
+
+.vka-hero__accent { color: #9FD0E0; }
+
+.vka-hero__lede {
+  font-size: 18px;
+  line-height: 1.68;
+  color: #DCE6EA;
+  margin: 0 0 30px;
+  max-width: 600px;
+}
+
+.vka-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.vka-hero__note {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(159, 208, 224, 0.38);
+  border-left: 4px solid #9FD0E0;
+  border-radius: 4px;
+  padding: 26px 26px 24px;
+}
+
+.vka-hero__note-label {
+  display: block;
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #9FD0E0;
+  margin-bottom: 12px;
+}
+
+.vka-hero__note-body {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #E4EDF1;
+  margin: 0;
+}
+
+.vka-hero__note-body em {
+  font-style: italic;
+  color: #ffffff;
+}
+
+/* --- Why neutral -------------------------------------------------------- */
+
+.vka-neutral {
+  background: #ffffff;
+  padding: 86px 24px;
+}
+
+.vka-four {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 40px;
+  margin-top: 36px;
+}
+
+.vka-four__item {
+  border-top: 2px solid #D5E2E8;
+  padding-top: 20px;
+}
+
+.vka-four__h {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #15303B;
+  margin: 0 0 10px;
+}
+
+.vka-four__item p {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #5A6B73;
+  margin: 0;
+}
+
+/* --- Base material grid ------------------------------------------------- */
+
+.vka-base {
+  background: #EFF4F7;
+  padding: 86px 24px;
+  scroll-margin-top: 90px;
+}
+
+.vka-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 38px;
+}
+
+.vka-tile {
+  background: #ffffff;
+  border: 1px solid #D8E4EA;
+  border-radius: 6px;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.vka-tile__photo {
+  display: block;
+  width: 100%;
+  height: 168px;
+  object-fit: cover;
+  background: #E4EDF1;
+}
+
+.vka-tile__body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.vka-tile__name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 700;
+  color: #15303B;
+  margin: 0 0 10px;
+}
+
+.vka-tile__note {
+  font-size: 15px;
+  line-height: 1.68;
+  color: #5A6B73;
+  margin: 0 0 18px;
+}
+
+.vka-tile__list {
+  list-style: none;
+  margin: auto 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid #E4EDF1;
+}
+
+.vka-tile__list li {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #1B4A5C;
+  padding: 5px 0;
+}
+
+.vka-base__caveat {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #54666E;
+  margin: 32px 0 0;
+  padding-left: 18px;
+  border-left: 3px solid #C3D6DF;
+  max-width: 880px;
+}
+
+.vka-base__check {
+  margin: 24px 0 0;
+  font-size: 16px;
+}
+
+/* --- The four brands ---------------------------------------------------- */
+
+.vka-brands {
+  background: #15303B;
+  padding: 86px 24px;
+}
+
+.vka-rows {
+  margin-top: 38px;
+  border-top: 1px solid rgba(159, 208, 224, 0.28);
+}
+
+.vka-row {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 32px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(159, 208, 224, 0.28);
+}
+
+.vka-row__name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px;
+}
+
+.vka-row__origin {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #9FD0E0;
+}
+
+.vka-row__facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.vka-row__facts dt {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #9FD0E0;
+  margin-bottom: 7px;
+}
+
+.vka-row__facts dd {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: #DCE6EA;
+}
+
+.vka-brands__after {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #BACDD5;
+  margin: 30px 0 0;
+  max-width: 880px;
+}
+
+/* --- Flavoured ---------------------------------------------------------- */
+
+.vka-flavor {
+  background: #ffffff;
+  padding: 86px 24px;
+}
+
+.vka-pairs {
+  margin-top: 36px;
+  display: grid;
+  gap: 4px;
+}
+
+.vka-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: 24px 0 24px 20px;
+  border-left: 3px solid #C3D6DF;
+  transition: border-color 0.2s ease;
+}
+
+.vka-pair:hover { border-left-color: #1B4A5C; }
+
+.vka-pair__flavor {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #15303B;
+  margin: 0;
+}
+
+.vka-pair__bottles {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.66;
+  color: #1B4A5C;
+  margin: 0;
+}
+
+.vka-pair__use {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #5A6B73;
+  margin: 0;
+}
+
+.vka-flavor__flag {
+  margin: 34px 0 0;
+  padding: 22px 24px;
+  background: #EFF4F7;
+  border-radius: 5px;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #3B4D56;
+}
+
+.vka-flavor__flag strong { color: #15303B; }
+
+/* --- Worth it ----------------------------------------------------------- */
+
+.vka-worth {
+  background: #EFF4F7;
+  padding: 86px 24px;
+  scroll-margin-top: 90px;
+}
+
+.vka-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.vka-split__col {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 30px 28px 26px;
+  border-top: 5px solid #C3D6DF;
+}
+
+.vka-split__col--sip { border-top-color: #1B4A5C; }
+
+.vka-split__photo {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 0 0 22px;
+  background: #E4EDF1;
+}
+
+@media (max-width: 700px) {
+  .vka-split__photo { height: 160px; }
+  .vka-tile__photo { height: 150px; }
+}
+
+.vka-split__h {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 700;
+  color: #15303B;
+  margin: 0 0 14px;
+}
+
+.vka-split__col p {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #5A6B73;
+  margin: 0 0 16px;
+}
+
+.vka-split__names {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.8;
+  color: #1B4A5C !important;
+  padding: 16px 0;
+  border-top: 1px solid #E4EDF1;
+  border-bottom: 1px solid #E4EDF1;
+}
+
+.vka-split__tail { margin-bottom: 0 !important; }
+
+.vka-worth__middle {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #3B4D56;
+  margin: 32px 0 0;
+  max-width: 880px;
+}
+
+/* --- Visit -------------------------------------------------------------- */
+
+.vka-visit {
+  background: #1B4A5C;
+  padding: 86px 24px;
+}
+
+.vka-counter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 36px;
+  margin-top: 38px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(159, 208, 224, 0.34);
+  border-radius: 6px;
+  padding: 32px;
+}
+
+.vka-counter__h {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 18px;
+}
+
+.vka-counter__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid rgba(159, 208, 224, 0.26);
+  margin: 0;
+}
+
+.vka-counter__days {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  color: #DCE6EA;
+}
+
+.vka-counter__time {
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.vka-counter__fine {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #BACDD5;
+  margin: 18px 0 0;
+}
+
+.vka-counter__way {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #DCE6EA;
+  margin: 0 0 16px;
+}
+
+.vka-counter__way:last-child { margin-bottom: 0; }
+
+.vka-counter__kind {
+  display: inline-block;
+  font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #15303B;
+  background: #9FD0E0;
+  border-radius: 3px;
+  padding: 3px 9px;
+  margin-right: 8px;
+}
+
+.vka-visit__tail {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #BACDD5;
+  margin: 28px 0 0;
+  max-width: 880px;
+}
+
+/* --- FAQ ---------------------------------------------------------------- */
+
+.vka-faq {
+  background: #ffffff;
+  padding: 86px 24px;
+}
+
+.vka-faq .faq-item {
+  background: none;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid #DCE6EA;
+}
+
+.vka-faq .faq-question {
+  padding: 22px 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: #15303B;
+  background: none;
+  width: 100%;
+  text-align: left;
+}
+
+.vka-faq .faq-icon {
+  color: #1B4A5C;
+  font-size: 22px;
+}
+
+.vka-faq .faq-answer p {
+  padding: 0 0 22px;
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #5A6B73;
+}
+
+/* --- CTA ---------------------------------------------------------------- */
+
+.vka-cta {
+  background: #F9F7F4;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.vka-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #15303B;
+  margin: 0 0 16px;
+}
+
+.vka-cta__sub {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #5A6B73;
+  margin: 0 auto 30px;
+  max-width: 620px;
+}
+
+.vka-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+/* --- Responsive --------------------------------------------------------- */
+
+@media (max-width: 980px) {
+  .vka-hero__inner { grid-template-columns: 1fr; gap: 34px; }
+  .vka-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vka-row { grid-template-columns: 1fr; gap: 18px; }
+  .vka-counter { grid-template-columns: 1fr; gap: 30px; }
+  .vka-pair { grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 20px; }
+  .vka-pair__use { grid-column: 2; }
+}
+
+@media (max-width: 760px) {
+  .vka-hero { padding: 80px 20px 72px; }
+  .vka-hero__title { font-size: 34px; }
+  .vka-hero__lede { font-size: 16.5px; }
+  .vka-title { font-size: 29px; }
+  .vka-lead { font-size: 16.5px; }
+  .vka-neutral,
+  .vka-base,
+  .vka-brands,
+  .vka-flavor,
+  .vka-worth,
+  .vka-visit,
+  .vka-faq { padding: 64px 20px; }
+  .vka-four { grid-template-columns: 1fr; gap: 22px; }
+  .vka-grid { grid-template-columns: 1fr; }
+  .vka-row__facts { grid-template-columns: 1fr; gap: 16px; }
+  .vka-split { grid-template-columns: 1fr; }
+  .vka-pair { grid-template-columns: 1fr; gap: 10px; padding-left: 16px; }
+  .vka-pair__use { grid-column: 1; }
+  .vka-counter { padding: 24px 20px; }
+  .vka-cta__title { font-size: 28px; }
+  .vka-btn { width: 100%; }
+  .vka-cta__actions,
+  .vka-hero__actions { flex-direction: column; }
 }
