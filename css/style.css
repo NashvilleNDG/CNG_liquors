@@ -13305,6 +13305,7 @@ a.hero-card:hover {
   font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
   font-weight: 700; color: #6E5527; margin: 0 0 12px;
 }
+.cpg-eyebrow--light { color: #C9A84C; }
 .cpg-title {
   font-family: "Playfair Display", Georgia, serif;
   font-size: 38px; line-height: 1.18; font-weight: 700;
@@ -13326,7 +13327,7 @@ a.hero-card:hover {
 .cpg-btn--gold:hover { background: #D8BA66; }
 .cpg-btn--ghost { border: 1px solid rgba(255,255,255,0.5); color: #ffffff; }
 .cpg-btn--ghost:hover { border-color: #C9A84C; color: #C9A84C; }
-.cpg-btn--ghost-dark { border: 1px solid #C2B79A; color: #1A1A1A; }
+.cpg-btn--ghost-dark { border: 1px solid #948455; color: #1A1A1A; }
 .cpg-btn--ghost-dark:hover { border-color: #6E5527; color: #6E5527; }
 
 /* Hero */
@@ -13533,3 +13534,283 @@ a.hero-card:hover {
 
 .wsm-style-card__link { color: #6E5527; font-weight: 600; text-decoration: underline; }
 .wsm-style-card__link:hover { color: #7B1D2E; }
+
+/* ==========================================================================
+   Scotch, Cognac & Japanese Whiskey landing page (.scj-)
+   Ink + brand gold. Contrast-checked: every colour pair on this page clears
+   WCAG AA for its size.
+   ========================================================================== */
+
+.scj-wrap { max-width: 1140px; margin: 0 auto; }
+.scj-wrap--narrow { max-width: 820px; }
+
+.scj-eyebrow {
+  font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+  font-weight: 700; color: #6E5527; margin: 0 0 12px;
+}
+.scj-eyebrow--light { color: #C9A84C; }
+.scj-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 38px; line-height: 1.18; font-weight: 700;
+  color: #1A1A1A; margin: 0 0 20px;
+  scroll-margin-top: 90px;
+}
+.scj-title--light { color: #ffffff; }
+.scj-lede { font-size: 17px; line-height: 1.75; color: #444444; margin: 0 0 32px; max-width: 760px; }
+.scj-lede--light { color: #D8D4C8; }
+.scj-link { color: #7B1D2E; font-weight: 600; text-decoration: underline; }
+.scj-link:hover { color: #8B1A2F; }
+
+.scj-btn {
+  display: inline-block; padding: 15px 28px; border-radius: 3px;
+  font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; text-decoration: none; transition: all .2s ease;
+}
+.scj-btn--gold { background: #C9A84C; color: #15171E; }
+.scj-btn--gold:hover { background: #D8BA66; }
+.scj-btn--ghost { border: 1px solid rgba(255,255,255,0.5); color: #ffffff; }
+.scj-btn--ghost:hover { border-color: #C9A84C; color: #C9A84C; }
+.scj-btn--ghost-dark { border: 1px solid #948455; color: #1A1A1A; }
+.scj-btn--ghost-dark:hover { border-color: #6E5527; color: #6E5527; }
+
+.scj-list { list-style: none; margin: 0; padding: 0; }
+.scj-list li {
+  position: relative; padding: 11px 0 11px 20px;
+  font-size: 15.5px; line-height: 1.6; color: #444444;
+  border-top: 1px solid #E6DCC4;
+}
+.scj-list li::before { content: ""; position: absolute; left: 0; top: 19px; width: 7px; height: 7px; border-radius: 50%; background: #C9A84C; }
+.scj-list li strong { color: #1A1A1A; }
+.scj-list--row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 26px; }
+
+.scj-note {
+  font-size: 15.5px; line-height: 1.8; color: #444444;
+  margin: 30px 0 0; padding: 18px 0 18px 22px;
+  border-left: 3px solid #C9A84C;
+}
+.scj-note strong { color: #1A1A1A; }
+
+/* Hero */
+.scj-hero {
+  position: relative; overflow: hidden;
+  background-color: #15171E;
+  padding: 104px 24px 96px;
+}
+.scj-hero__bg {
+  position: absolute; inset: 0; z-index: 0;
+  background-image: url("../image/scj-hero-800.webp");
+  background-size: cover; background-position: center 45%;
+}
+.scj-hero__bg::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(8,9,13,0.95) 0%, rgba(8,9,13,0.89) 46%, rgba(8,9,13,0.56) 100%);
+}
+.scj-hero .scj-wrap { position: relative; z-index: 1; }
+.scj-hero__kicker {
+  font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+  font-weight: 700; color: #C9A84C; margin: 0 0 18px;
+}
+.scj-hero__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 50px; line-height: 1.12; font-weight: 700;
+  color: #ffffff; margin: 0 0 22px;
+}
+.scj-hero__title-accent { color: #C9A84C; }
+.scj-hero__lede { font-size: 18px; line-height: 1.75; color: #ffffff; max-width: 660px; margin: 0 0 34px; }
+.scj-hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Age statements */
+.scj-age { background: #FBF8F0; padding: 86px 24px; }
+.scj-ladder { margin: 6px 0 0; }
+.scj-ladder__label {
+  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-weight: 700; color: #6E5527; margin: 0 0 6px;
+}
+.scj-ladder__rows { list-style: none; margin: 0; padding: 0; }
+.scj-ladder__rows li {
+  display: flex; align-items: baseline; gap: 22px;
+  border-top: 1px solid #E6DCC4; padding: 16px 0;
+}
+.scj-ladder__age {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 34px; font-weight: 700; color: #6E5527;
+  flex-shrink: 0; width: 56px;
+}
+.scj-ladder__name { font-size: 15.5px; line-height: 1.6; color: #444444; }
+
+/* Smoke */
+.scj-smoke { background: #1E2029; padding: 86px 24px; }
+.scj-smoke__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-bottom: 30px; }
+.scj-tier {
+  background: #15171E; border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 4px; overflow: hidden; display: flex; flex-direction: column;
+}
+.scj-tier__photo { display: block; width: 100%; height: 205px; object-fit: cover; background: #2A2C35; }
+.scj-tier__body { padding: 26px 28px 30px; display: flex; flex-direction: column; flex: 1; }
+.scj-tier__tag {
+  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-weight: 700; color: #C9A84C; margin: 0 0 10px;
+}
+.scj-tier__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px; font-weight: 700; color: #ffffff; margin: 0 0 12px;
+}
+.scj-tier p { font-size: 15.5px; line-height: 1.7; color: #D8D4C8; margin: 0 0 16px; }
+.scj-tier .scj-list li { color: #D8D4C8; border-top-color: rgba(255,255,255,0.14); }
+.scj-tier .scj-list li strong { color: #ffffff; }
+.scj-between { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.scj-between__block { border-top: 2px solid #C9A84C; padding-top: 20px; }
+.scj-between__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px; font-weight: 700; color: #ffffff; margin: 0 0 10px;
+}
+.scj-between__block p { font-size: 15.5px; line-height: 1.75; color: #D8D4C8; margin: 0; }
+
+/* Cognac grades */
+.scj-cognac { background: #ffffff; padding: 86px 24px; }
+.scj-cognac__photo {
+  display: block; width: 100%; height: 250px; object-fit: cover;
+  border-radius: 6px; margin: 0 0 34px; background: #EFE8D8;
+}
+.scj-grades { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.scj-grade { border-top: 2px solid #C9A84C; padding-top: 20px; }
+.scj-grade__mark {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 32px; font-weight: 700; color: #6E5527;
+  margin: 0 0 4px; letter-spacing: 0.02em;
+}
+.scj-grade__rule {
+  font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+  font-weight: 700; color: #1A1A1A; margin: 0 0 14px;
+}
+.scj-grade p { font-size: 15.5px; line-height: 1.7; color: #444444; margin: 0 0 14px; }
+
+/* Fine Champagne */
+.scj-fine { background: #15171E; padding: 86px 24px; }
+.scj-fine__grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 42px; align-items: center; }
+.scj-fine__photo {
+  display: block; width: 100%; height: 330px; object-fit: cover;
+  border-radius: 6px; background: #2A2C35;
+}
+.scj-fine__body { font-size: 15.5px; line-height: 1.8; color: #D8D4C8; margin: 0 0 16px; }
+.scj-fine .scj-link { color: #E0B96A; }
+.scj-fine .scj-link:hover { color: #F0D08C; }
+
+/* Japanese whisky */
+.scj-japan { background: #FBF8F0; padding: 86px 24px; }
+.scj-japan__grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 42px; align-items: center; }
+.scj-japan__photo {
+  display: block; width: 100%; height: 330px; object-fit: cover;
+  border-radius: 6px; background: #EFE8D8;
+}
+.scj-rules { list-style: none; margin: 0 0 20px; padding: 0; }
+.scj-rules li {
+  position: relative; padding: 10px 0 10px 24px;
+  font-size: 15.5px; line-height: 1.6; color: #444444;
+  border-top: 1px solid #E6DCC4;
+}
+.scj-rules li::before {
+  content: ""; position: absolute; left: 0; top: 18px;
+  width: 11px; height: 2px; background: #C9A84C;
+}
+.scj-japan__body { font-size: 15.5px; line-height: 1.8; color: #444444; margin: 0 0 14px; }
+.scj-japan__body strong { color: #1A1A1A; }
+.scj-japan__shelf { margin-top: 42px; border-top: 1px solid #E6DCC4; padding-top: 30px; }
+.scj-japan__shelf-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px; font-weight: 700; color: #1A1A1A; margin: 0 0 12px;
+}
+.scj-japan__note { font-size: 15.5px; line-height: 1.75; color: #444444; margin: 22px 0 0; }
+
+/* Small formats */
+.scj-small { background: #ffffff; padding: 86px 24px; }
+.scj-small__photo {
+  display: block; width: 100%; height: 240px; object-fit: cover;
+  border-radius: 6px; margin: 0 0 34px; background: #EFE8D8;
+}
+.scj-small__rows { list-style: none; margin: 0; padding: 0; }
+.scj-small__rows li {
+  display: flex; align-items: baseline; gap: 26px;
+  border-top: 1px solid #E6DCC4; padding: 18px 0;
+}
+.scj-small__size {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px; font-weight: 700; color: #6E5527;
+  flex-shrink: 0; width: 92px;
+}
+.scj-small__what { font-size: 15.5px; line-height: 1.65; color: #444444; }
+
+/* Visit */
+.scj-visit { background: #FBF8F0; padding: 86px 24px; }
+.scj-visit__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.scj-visit__block { border-top: 2px solid #C9A84C; padding-top: 20px; }
+.scj-visit__label {
+  font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+  font-weight: 700; color: #6E5527; margin: 0 0 14px;
+}
+.scj-visit__big { font-size: 16px; line-height: 1.7; color: #1A1A1A; font-weight: 600; margin: 0 0 12px; }
+.scj-visit__block p { font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 10px; }
+
+/* FAQ */
+.scj-faq { background: #ffffff; padding: 86px 24px; }
+.scj-faq .faq-item {
+  background: none; border: none; border-radius: 0;
+  border-bottom: 1px solid #E6DCC4; margin: 0;
+}
+.scj-faq .faq-question {
+  padding: 22px 0; font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px; font-weight: 700; color: #1A1A1A;
+  background: none; border: none; width: 100%; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 18px; text-align: left;
+}
+.scj-faq .faq-icon { color: #6E5527; font-size: 22px; line-height: 1; flex-shrink: 0; }
+.scj-faq .faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+.scj-faq .faq-answer p { font-size: 16px; line-height: 1.8; color: #444444; margin: 0 0 22px; }
+
+/* CTA */
+.scj-cta { background: #FBF8F0; padding: 86px 24px; text-align: center; }
+.scj-cta__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 34px; font-weight: 700; color: #1A1A1A; margin: 0 0 16px;
+}
+.scj-cta__text { font-size: 17px; line-height: 1.75; color: #444444; margin: 0 auto 30px; max-width: 640px; }
+.scj-cta__actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+@media (min-width: 800px) {
+  .scj-hero__bg { background-image: url("../image/scj-hero.webp"); }
+}
+
+@media (max-width: 980px) {
+  .scj-grades { grid-template-columns: 1fr; gap: 24px; }
+  .scj-list--row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+  .scj-fine__grid, .scj-japan__grid { grid-template-columns: 1fr; gap: 30px; }
+  .scj-fine__photo, .scj-japan__photo { height: 260px; order: 2; }
+  .scj-visit__grid { grid-template-columns: 1fr; gap: 26px; }
+}
+
+@media (max-width: 767px) {
+  .scj-hero { padding: 72px 20px 64px; }
+  .scj-hero__title { font-size: 33px; }
+  .scj-hero__lede { font-size: 16.5px; }
+  .scj-title { font-size: 28px; }
+  .scj-cta__title { font-size: 26px; }
+  .scj-age, .scj-smoke, .scj-cognac, .scj-fine, .scj-japan, .scj-small, .scj-visit, .scj-faq, .scj-cta { padding: 60px 20px; }
+  .scj-smoke__grid, .scj-between { grid-template-columns: 1fr; }
+  .scj-tier__photo { height: 170px; }
+  .scj-cognac__photo, .scj-small__photo { height: 170px; }
+  .scj-fine__photo, .scj-japan__photo { height: 210px; }
+  .scj-ladder__age { font-size: 28px; width: 46px; }
+  .scj-grade__mark { font-size: 28px; }
+  .scj-btn { padding: 14px 22px; font-size: 13px; }
+  .scj-faq .faq-question { font-size: 17px; }
+}
+
+@media (max-width: 599px) {
+  .scj-ladder__rows li, .scj-small__rows li { flex-direction: column; gap: 6px; }
+  .scj-small__size { width: auto; }
+  .scj-hero__actions .scj-btn, .scj-cta__actions .scj-btn { width: 100%; text-align: center; }
+}
